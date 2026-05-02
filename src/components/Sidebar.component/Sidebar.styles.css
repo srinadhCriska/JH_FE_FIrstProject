@@ -1,0 +1,8 @@
+.side-bar{
+    width: 76px;
+    min-height: 100vh;
+    background-color: #34384B;
+    /* position: fixed; */
+    left: 0;
+    top: 0;
+}
